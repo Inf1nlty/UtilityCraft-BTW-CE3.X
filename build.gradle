@@ -30,6 +30,10 @@ repositories {
     maven {
         url 'https://btw-community.github.io/btw-mvn/'
     }
+    maven {
+        name = 'ModdedBTW'
+        url = 'https://maven.limingzxc.top/repository/maven-public/'
+    }
 	mavenCentral() //For fastutil
 }
 
@@ -48,6 +52,9 @@ dependencies {
 	mappings "btw.community:mappings:1.0.3"
 
 	modImplementation "net.fabricmc:fabric-loader:${project.loader_version}"
+	modImplementation 'org.moddedbtw:manylib:2.3.0'
+	compileOnly 'org.moddedbtw:mod-menu:10.1.0:dev'
+	modLocalRuntime 'org.moddedbtw:health-hud:1.0.0'
 
 	implementation 'net.fabricmc:fabric-loom:1.4-SNAPSHOT'
 
@@ -102,8 +109,17 @@ java {
 jar {
 	from sourceSets.main.output.resourcesDir
 	from sourceSets.main.output.classesDirs
+}
+
+tasks.withType(Jar).configureEach {
 	from("LICENSE") {
 		rename { "${it}_${project.archivesBaseName}"}
+	}
+	from("THIRD_PARTY_NOTICES.md") {
+		into "META-INF"
+	}
+	from("licenses") {
+		into "META-INF/licenses"
 	}
 }
 

@@ -2,6 +2,7 @@ package com.inf1nlty.utilitycraft.item.rapier;
 
 import api.item.items.SwordItem;
 import btw.community.utilitycraft.UtilityCraftAddon;
+import com.inf1nlty.utilitycraft.UCConfigs;
 import net.minecraft.src.*;
 import org.lwjgl.input.Keyboard;
 
@@ -24,6 +25,9 @@ public abstract class ItemRapier extends SwordItem implements IRapier {
 
     @Override
     public void playAttackSound(EntityPlayer player, EntityLivingBase target) {
+        if (player.worldObj.isRemote && !UCConfigs.RAPIER_ATTACK_SOUND.getBooleanValue()) {
+            return;
+        }
 
         boolean hasArmor = false;
 

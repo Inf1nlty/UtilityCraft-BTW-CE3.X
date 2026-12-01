@@ -49,6 +49,22 @@ public class UCRecipes {
         RecipeManager.addRecipe(new ItemStack(UCItems.golden_rapier, 1), new Object[] {"  G", "GG ", "HG ", 'G', new ItemStack(Item.ingotGold, 1, 0), 'H', BTWItems.haft});
         RecipeManager.addRecipe(new ItemStack(UCItems.iron_rapier, 1), new Object[] {"  I", "II ", "HI ", 'I', new ItemStack(Item.ingotIron, 1, 0), 'H', BTWItems.haft});
         RecipeManager.addRecipe(new ItemStack(UCItems.diamond_rapier, 1), new Object[] {"  D", "DD ", "HD ", 'D', new ItemStack(BTWItems.diamondIngot, 1, 0), 'H', BTWItems.haft});
+
+        RecipeManager.addRecipe(new ItemStack(UCItems.golden_mace), new Object[] {"III", "IBI", " H ", 'I', Item.ingotGold, 'B', Block.blockGold, 'H', BTWItems.haft});
+        RecipeManager.addRecipe(new ItemStack(UCItems.iron_mace), new Object[] {"III", "IBI", " H ", 'I', Item.ingotIron, 'B', Block.blockIron, 'H', BTWItems.haft});
+        RecipeManager.addRecipe(new ItemStack(UCItems.diamond_mace), new Object[] {"III", "IBI", " H ", 'I', BTWItems.diamondIngot, 'B', BTWBlocks.diamondIngot, 'H', BTWItems.haft});
+        RecipeManager.addRecipe(new ItemStack(UCItems.golden_nunchaku), new Object[] {" S ", "I I", 'S', Item.silk, 'I', Item.ingotGold});
+        RecipeManager.addRecipe(new ItemStack(UCItems.iron_nunchaku), new Object[] {" S ", "I I", 'S', Item.silk, 'I', Item.ingotIron});
+        RecipeManager.addRecipe(new ItemStack(UCItems.diamond_nunchaku), new Object[] {" S ", "I I", 'S', Item.silk, 'I', BTWItems.diamondIngot});
+        RecipeManager.addRecipe(new ItemStack(UCItems.golden_paxel), new Object[] {"ASP", " H ", " H ", 'A', Item.axeGold, 'S', Item.shovelGold, 'P', Item.pickaxeGold, 'H', BTWItems.haft});
+        RecipeManager.addRecipe(new ItemStack(UCItems.iron_paxel), new Object[] {"ASP", " H ", " H ", 'A', Item.axeIron, 'S', Item.shovelIron, 'P', Item.pickaxeIron, 'H', BTWItems.haft});
+        RecipeManager.addRecipe(new ItemStack(UCItems.diamond_paxel), new Object[] {"ASP", " H ", " H ", 'A', Item.axeDiamond, 'S', Item.shovelDiamond, 'P', Item.pickaxeDiamond, 'H', BTWItems.haft});
+
+        RecipeManager.addRecipe(new ItemStack(UCItems.iron_saber), new Object[] {" I ", " I ", "IH ", 'I', Item.ingotIron, 'H', new ItemStack(UCItems.golden_saber, 1, Short.MAX_VALUE)}).func_92100_c();
+        RecipeManager.addRecipe(new ItemStack(UCItems.iron_rapier), new Object[] {"  I", "II ", "HI ", 'I', Item.ingotIron, 'H', new ItemStack(UCItems.golden_rapier, 1, Short.MAX_VALUE)}).func_92100_c();
+        RecipeManager.addRecipe(new ItemStack(UCItems.iron_mace), new Object[] {"III", "IBI", " H ", 'I', Item.ingotIron, 'B', Block.blockIron, 'H', new ItemStack(UCItems.golden_mace, 1, Short.MAX_VALUE)}).func_92100_c();
+        RecipeManager.addRecipe(new ItemStack(UCItems.iron_nunchaku), new Object[] {" S ", "IHI", 'S', Item.silk, 'I', Item.ingotIron, 'H', new ItemStack(UCItems.golden_nunchaku, 1, Short.MAX_VALUE)}).func_92100_c();
+        RecipeManager.addRecipe(new ItemStack(UCItems.iron_paxel), new Object[] {"ASP", " H ", 'A', Item.axeIron, 'S', Item.shovelIron, 'P', Item.pickaxeIron, 'H', new ItemStack(UCItems.golden_paxel, 1, Short.MAX_VALUE)}).func_92100_c();
     }
 
     private static void addCauldronRecipes() {
@@ -69,6 +85,18 @@ public class UCRecipes {
     }
 
     private static void addCrucibleRecipes() {
+        RecipeManager.addStokedCrucibleRecipe(new ItemStack[]{new ItemStack(Item.goldNugget, 42), new ItemStack(Item.goldNugget, 42)}, new ItemStack[]{new ItemStack(UCItems.golden_mace, 1, Short.MAX_VALUE)});
+        RecipeManager.addStokedCrucibleRecipe(new ItemStack[]{new ItemStack(BTWItems.ironNugget, 42), new ItemStack(BTWItems.ironNugget, 42)}, new ItemStack[]{new ItemStack(UCItems.iron_mace, 1, Short.MAX_VALUE)});
+        RecipeManager.addStokedCrucibleRecipe(new ItemStack(BTWItems.diamondIngot, 14), new ItemStack[]{new ItemStack(UCItems.diamond_mace, 1, Short.MAX_VALUE)});
+        RecipeManager.addStokedCrucibleRecipe(new ItemStack(BTWItems.soulforgedSteelIngot, 21), new ItemStack[]{new ItemStack(UCItems.soulforged_steel_mace, 1, Short.MAX_VALUE)});
+        RecipeManager.addStokedCrucibleRecipe(new ItemStack(Item.goldNugget, 12), new ItemStack[]{new ItemStack(UCItems.golden_nunchaku, 1, Short.MAX_VALUE)});
+        RecipeManager.addStokedCrucibleRecipe(new ItemStack(BTWItems.ironNugget, 12), new ItemStack[]{new ItemStack(UCItems.iron_nunchaku, 1, Short.MAX_VALUE)});
+        RecipeManager.addStokedCrucibleRecipe(new ItemStack(BTWItems.diamondIngot, 2), new ItemStack[]{new ItemStack(UCItems.diamond_nunchaku, 1, Short.MAX_VALUE)});
+        RecipeManager.addStokedCrucibleRecipe(new ItemStack(BTWItems.soulforgedSteelIngot, 2), new ItemStack[]{new ItemStack(UCItems.soulforged_steel_nunchaku, 1, Short.MAX_VALUE)});
+        RecipeManager.addStokedCrucibleRecipe(new ItemStack(Item.goldNugget, 36), new ItemStack[]{new ItemStack(UCItems.golden_paxel, 1, Short.MAX_VALUE)});
+        RecipeManager.addStokedCrucibleRecipe(new ItemStack(BTWItems.ironNugget, 36), new ItemStack[]{new ItemStack(UCItems.iron_paxel, 1, Short.MAX_VALUE)});
+        RecipeManager.addStokedCrucibleRecipe(new ItemStack(BTWItems.diamondIngot, 6), new ItemStack[]{new ItemStack(UCItems.diamond_paxel, 1, Short.MAX_VALUE)});
+        RecipeManager.addStokedCrucibleRecipe(new ItemStack(BTWItems.soulforgedSteelIngot, 6), new ItemStack[]{new ItemStack(UCItems.soulforged_steel_paxel, 1, Short.MAX_VALUE)});
         RecipeManager.addStokedCrucibleRecipe(new ItemStack(Item.goldNugget, 18), new ItemStack[]{new ItemStack(UCItems.golden_saber, 1, Short.MAX_VALUE)});
         RecipeManager.addStokedCrucibleRecipe(new ItemStack(BTWItems.ironNugget, 18), new ItemStack[]{new ItemStack(UCItems.iron_saber, 1, Short.MAX_VALUE)});
         RecipeManager.addStokedCrucibleRecipe(new ItemStack(BTWItems.diamondIngot, 3), new ItemStack[]{new ItemStack(UCItems.diamond_saber, 1, Short.MAX_VALUE)});
@@ -81,6 +109,9 @@ public class UCRecipes {
     }
 
     private static void addSoulforgeRecipes() {
+        RecipeManager.addSoulforgeRecipe(new ItemStack(UCItems.soulforged_steel_mace), new Object[] {"III", "IBI", " H ", 'I', BTWItems.soulforgedSteelIngot, 'B', BTWBlocks.soulforgedSteelBlock, 'H', BTWItems.haft});
+        RecipeManager.addSoulforgeRecipe(new ItemStack(UCItems.soulforged_steel_nunchaku), new Object[] {" S ", "I I", 'S', Item.silk, 'I', BTWItems.soulforgedSteelIngot});
+        RecipeManager.addSoulforgeRecipe(new ItemStack(UCItems.soulforged_steel_paxel), new Object[] {"ASP", " H ", " H ", " H ", 'A', BTWItems.steelAxe, 'S', BTWItems.steelShovel, 'P', BTWItems.steelPickaxe, 'H', BTWItems.haft});
         if (!isNightmareModeLoaded()) {
         RecipeManager.addSoulforgeRecipe(new ItemStack(UCBlocks.steelChest,4), new Object[]{"SSSS", "SCCS", "SCCS", "SSSS", 'S', UCItems.soulforged_steel_sheet, 'C', new ItemStack(BTWBlocks.chest)});}
         RecipeManager.addShapelessSoulforgeRecipe(new ItemStack(UCItems.soulforged_steel_sheet, 8), new Object[] {new ItemStack(BTWItems.soulforgedSteelIngot), new ItemStack(BTWItems.soulforgedSteelIngot), new ItemStack(BTWItems.soulforgedSteelIngot), new ItemStack(BTWItems.soulforgedSteelIngot)});

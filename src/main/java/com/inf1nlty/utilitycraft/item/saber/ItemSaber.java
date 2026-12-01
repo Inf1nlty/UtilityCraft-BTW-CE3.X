@@ -3,6 +3,7 @@ package com.inf1nlty.utilitycraft.item.saber;
 import api.item.items.SwordItem;
 import btw.community.utilitycraft.UtilityCraftAddon;
 import com.inf1nlty.utilitycraft.UCEnchantments;
+import com.inf1nlty.utilitycraft.UCConfigs;
 import com.inf1nlty.utilitycraft.item.ISweepAttack;
 import com.inf1nlty.utilitycraft.util.UCDamageUtils;
 import net.minecraft.src.*;
@@ -59,6 +60,9 @@ public abstract class ItemSaber extends SwordItem implements ISaber, ISweepAttac
 
     @Override
     public void playAttackSound(EntityPlayer player, EntityLivingBase target) {
+        if (player.worldObj.isRemote && !UCConfigs.SABER_ATTACK_SOUND.getBooleanValue()) {
+            return;
+        }
         int sweepIndex = player.worldObj.rand.nextInt(UtilityCraftAddon.SWEEP_ATTACK_SOUNDS.length);
         String sweepSound = UtilityCraftAddon.SWEEP_ATTACK_SOUNDS[sweepIndex].sound();
         player.worldObj.playSoundAtEntity(player, sweepSound, 0.4F, 1.0F + (player.worldObj.rand.nextFloat() - 0.5F) * 0.4F);

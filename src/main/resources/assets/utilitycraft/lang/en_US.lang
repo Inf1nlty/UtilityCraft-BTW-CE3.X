@@ -10,6 +10,21 @@ item.iron_rapier.name=Iron Rapier
 item.diamond_rapier.name=Diamond Rapier
 item.soulforged_steel_rapier.name=Refined Rapier
 
+item.golden_mace.name=Golden Mace
+item.iron_mace.name=Iron Mace
+item.diamond_mace.name=Diamond Mace
+item.soulforged_steel_mace.name=Soulforged Steel Mace
+
+item.golden_nunchaku.name=Golden Nunchaku
+item.iron_nunchaku.name=Iron Nunchaku
+item.diamond_nunchaku.name=Diamond Nunchaku
+item.soulforged_steel_nunchaku.name=Soulforged Steel Nunchaku
+
+item.golden_paxel.name=Golden Paxel
+item.iron_paxel.name=Iron Paxel
+item.diamond_paxel.name=Diamond Paxel
+item.soulforged_steel_paxel.name=Soulforged Steel Paxel
+
 tile.SteelChest.name=Soulforged Steel Chest
 
 tile.white_concrete.name=White Concrete
@@ -109,3 +124,15 @@ item.utilitycraft.rapier.tip=§7Hold §eShift§7 for more information
 item.utilitycraft.rapier.desc=§bAttacks faster and ignores 50% of the target's armor.
 item.utilitycraft.saber.tip=§7Hold §eShift§7 for more information
 item.utilitycraft.saber.desc=§bSweeping Damage: %.1f
+item.utilitycraft.mace.desc=§bDouble base damage and 50% armor penetration against skeletons.
+item.utilitycraft.nunchaku.desc=§bHold left-click to spin; consecutive hits increase damage by up to 100%.
+
+config.menu.name.utilitycraft=Utility Craft
+config.menu.comment.utilitycraft=Weapon attack sounds
+config.tab.misc=Misc
+config.name.utilitycraft.rapierAttackSound=Rapier attack sound
+config.comment.utilitycraft.rapierAttackSound=Enable rapier attack sound
+config.name.utilitycraft.saberAttackSound=Saber attack sound
+config.comment.utilitycraft.saberAttackSound=Enable saber attack sound
+config.name.utilitycraft.nunchakuAttackSound=Nunchaku attack sound
+config.comment.utilitycraft.nunchakuAttackSound=Enable nunchaku attack sound

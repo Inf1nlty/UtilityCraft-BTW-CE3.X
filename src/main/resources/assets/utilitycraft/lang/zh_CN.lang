@@ -5,10 +5,25 @@ item.iron_saber.name=铁军刀
 item.diamond_saber.name=钻石军刀
 item.soulforged_steel_saber.name=熔魂钢军刀
 
-item.golden_rapier.name=金刺剑
-item.iron_rapier.name=铁刺剑
-item.diamond_rapier.name=钻石刺剑
-item.soulforged_steel_rapier.name=熔魂钢刺剑
+item.golden_rapier.name=金迅捷剑
+item.iron_rapier.name=铁迅捷剑
+item.diamond_rapier.name=钻石迅捷剑
+item.soulforged_steel_rapier.name=熔魂钢迅捷剑
+
+item.golden_mace.name=金狼牙棒
+item.iron_mace.name=铁狼牙棒
+item.diamond_mace.name=钻石狼牙棒
+item.soulforged_steel_mace.name=熔魂钢狼牙棒
+
+item.golden_nunchaku.name=金双节棍
+item.iron_nunchaku.name=铁双节棍
+item.diamond_nunchaku.name=钻石双节棍
+item.soulforged_steel_nunchaku.name=熔魂钢双节棍
+
+item.golden_paxel.name=金镐尖斧
+item.iron_paxel.name=铁镐尖斧
+item.diamond_paxel.name=钻石镐尖斧
+item.soulforged_steel_paxel.name=熔魂钢镐尖斧
 
 tile.SteelChest.name=熔魂钢箱子
 
@@ -109,3 +124,15 @@ item.utilitycraft.rapier.tip=§7按住§eShift§7查看更多信息
 item.utilitycraft.rapier.desc=§b攻击速度较快且无视目标50%护甲
 item.utilitycraft.saber.tip=§7按住§eShift§7查看更多信息
 item.utilitycraft.saber.desc=§b横扫伤害: %.1f
+item.utilitycraft.mace.desc=§b对骷髅类生物基础伤害翻倍，无视50%护甲
+item.utilitycraft.nunchaku.desc=§b按住左键持续挥舞，连续命中最多提高100%伤害。
+
+config.menu.name.utilitycraft=实用工艺
+config.menu.comment.utilitycraft=武器攻击音效设置
+config.tab.misc=杂项
+config.name.utilitycraft.rapierAttackSound=迅捷剑攻击音效
+config.comment.utilitycraft.rapierAttackSound=是否启用迅捷剑的攻击音效
+config.name.utilitycraft.saberAttackSound=军刀攻击音效
+config.comment.utilitycraft.saberAttackSound=是否启用军刀的攻击音效
+config.name.utilitycraft.nunchakuAttackSound=双节棍攻击音效
+config.comment.utilitycraft.nunchakuAttackSound=是否启用双节棍的攻击音效

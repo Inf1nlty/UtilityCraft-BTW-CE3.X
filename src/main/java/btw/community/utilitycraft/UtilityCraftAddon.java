@@ -10,8 +10,14 @@ import com.inf1nlty.utilitycraft.init.UCRecipes;
 import com.inf1nlty.utilitycraft.item.UCItems;
 import com.inf1nlty.utilitycraft.network.ColoredCementCtrlNet;
 import com.inf1nlty.utilitycraft.network.SteelLockerNet;
+import com.inf1nlty.utilitycraft.network.NunchakuNetwork;
+import com.inf1nlty.utilitycraft.UCConfigs;
+import net.fabricmc.api.EnvType;
+import net.fabricmc.loader.api.FabricLoader;
 
 public class UtilityCraftAddon extends BTWAddon {
+
+    public static final AddonSoundRegistryEntry NUNCHAKU_ATTACK_SOUND = new AddonSoundRegistryEntry("utilitycraft:weapon.nunchaku");
 
     public static final AddonSoundRegistryEntry[] SWEEP_ATTACK_SOUNDS = new AddonSoundRegistryEntry[7];
     static {
@@ -30,6 +36,9 @@ public class UtilityCraftAddon extends BTWAddon {
     @Override
     public void initialize() {
         AddonHandler.logMessage(getName() + " v" + getVersionString() + " Initializing...");
+        if (FabricLoader.getInstance().getEnvironmentType() == EnvType.CLIENT) {
+            UCConfigs.initialize();
+        }
         UCBlocks.registerBlocks();
         UCItems.registerItems();
         UCRecipes.registerRecipes();
@@ -37,5 +46,6 @@ public class UtilityCraftAddon extends BTWAddon {
 
         SteelLockerNet.register(this);
         ColoredCementCtrlNet.register(this);
+        NunchakuNetwork.register();
     }
 }

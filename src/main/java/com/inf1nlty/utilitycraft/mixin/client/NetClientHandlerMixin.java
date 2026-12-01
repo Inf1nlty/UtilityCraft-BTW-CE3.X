@@ -1,5 +1,6 @@
 package com.inf1nlty.utilitycraft.mixin.client;
 
+import com.inf1nlty.utilitycraft.UCConfigs;
 import com.inf1nlty.utilitycraft.block.BlockSteelChest;
 import com.inf1nlty.utilitycraft.client.gui.GuiLocker;
 import com.inf1nlty.utilitycraft.entity.EntityObsidianBoat;
@@ -12,6 +13,13 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
 @Mixin(NetClientHandler.class)
 public abstract class NetClientHandlerMixin {
+
+    @Inject(method = "handleLevelSound", at = @At("HEAD"), cancellable = true)
+    private void filterWeaponAttackSound(Packet62LevelSound packet, CallbackInfo ci) {
+        if (!UCConfigs.isSoundEnabled(packet.getSoundName())) {
+            ci.cancel();
+        }
+    }
 
     @Inject(method = "handleOpenWindow", at = @At("HEAD"), cancellable = true)
     private void utilitycraft$handleOpenWindow(Packet100OpenWindow packet, CallbackInfo ci) {

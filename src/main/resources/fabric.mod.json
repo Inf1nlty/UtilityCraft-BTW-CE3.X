@@ -17,6 +17,9 @@
   "entrypoints": {
     "main": [
     ],
+    "modmenu": [
+      "com.inf1nlty.utilitycraft.client.compat.ModMenuIntegration"
+    ],
     "btw:addon": [
       "btw.community.utilitycraft.UtilityCraftAddon"
     ],
@@ -32,7 +35,8 @@
   ],
   "accessWidener" : "utilitycraft.accessWidener",
   "depends": {
-    "fabricloader": ">=0.14.19",
+    "fabricloader": ">=0.18.2",
+    "manylib": ">=2.3.0",
     "minecraft": "1.6.4"
   }
 }
